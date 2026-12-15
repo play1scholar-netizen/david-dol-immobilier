@@ -192,3 +192,17 @@ details p{color:var(--text2)}
 .doc-frame img{margin-top:0!important}
 .close-doc{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:var(--r);border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:28px;line-height:1;display:grid;place-items:center;box-shadow:0 1px 4px #0003}
 .close-doc:hover{background:var(--warm)}
+
+/* Pourquoi des frais d'agence — coches et tableau avantage client */
+.pourquoi{padding-top:0}
+.ticks{list-style:none;padding:0;margin:0 0 var(--s4)}
+.ticks li{position:relative;padding-left:32px;margin-bottom:var(--s3);color:var(--ink)}
+.ticks li::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 7' fill='none' stroke='%23252526' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.ticks-row{display:grid;gap:var(--s3);margin-top:var(--s4)}
+.ticks-row li{background:var(--warm);border-radius:var(--r);padding:var(--s3) var(--s4) var(--s3) 48px;margin:0;font-weight:600}
+.ticks-row li::before{left:16px;top:calc(50% - 10px)}
+.step-body .ticks{padding-left:0}
+table.avantages th,table.avantages td{text-align:left;vertical-align:top;width:50%}
+table.avantages td:last-child{font-weight:600}
+table.avantages td:last-child::before{content:"✓ ";color:var(--gold-dark)}
+@media(min-width:600px){.ticks-row{grid-template-columns:repeat(3,1fr)}}
